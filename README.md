@@ -1,4 +1,4 @@
-## Hi there 👋
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&pause=1000&color=58A6FF&vCenter=true&width=500&lines=Hi+there+%F0%9F%91%8B" alt="Hi there" />
 
 <!--
 **mweeo/mweeo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
