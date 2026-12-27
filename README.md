@@ -1,11 +1,11 @@
 <img src="https://komarev.com/ghpvc/?username=yumdalton&label=%E3%80%80%3F%E3%80%80&color=9641CB&labelColor=808080&style=flat-square" alt="　?　" />
 
 <details>
-  <summary>Show details</summary>
+  <summary>friends</summary>
 
   txt txt txt
   - txt
   - txt
 </details>
 
-<img src="https://github.com/user-attachments/assets/0ef5d7c1-3a50-47d7-90d5-90e83ff4a273" width="400" alt="README image" />
+<img align="right" src="https://github.com/user-attachments/assets/0ef5d7c1-3a50-47d7-90d5-90e83ff4a273" width="400" alt="README image" />
