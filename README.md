@@ -4,11 +4,13 @@
   <tr>
     <td>
 
-This text will sit beside the image on the left.
+<details>
+  <summary>Show details</summary>
 
-txt txt txt
-- txt
-- txt
+  txt txt txt
+  - txt
+  - txt
+</details>
 
     </td>
     <td>
