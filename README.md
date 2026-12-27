@@ -12,7 +12,7 @@ txt txt txt
 
     </td>
     <td>
-      <img src="https://github.com/user-attachments/assets/0ef5d7c1-3a50-47d7-90d5-90e8ff4a273" width="400" alt="README image" />
+      <img src="https://github.com/user-attachments/assets/0ef5d7c1-3a50-47d7-90d5-90e83ff4a273" width="400" alt="README image" />
     </td>
   </tr>
 </table>
