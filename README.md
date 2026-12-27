@@ -8,4 +8,4 @@
   - txt
 </details>
 
-<img align="right" src="https://github.com/user-attachments/assets/0ef5d7c1-3a50-47d7-90d5-90e83ff4a273" width="400" alt="README image" />
+<img align="right" src="https://github.com/user-attachments/assets/9fd84aa6-757d-49a0-a264-eb1a46448aaf" width="400" alt="README image" />
