@@ -3,9 +3,13 @@
 <details>
   <summary>friends</summary>
 
-  txt txt txt
-  - txt
-  - txt
+  [fyo ♡](https://github.com/Silly-Fyo)　[lio ♡](https://github.com/skincaves)　[papa remii](https://github.com/kingofalejandro)　[rui](https://github.com/rooielle)　[jaybie](https://github.com/JaysonCalix)
+  
+  [jaxiee ♡](https://github.com/lwkynotme)　[marshall](https://github.com/firepupp)
+  　[muffie](https://github.com/Knightb3rryyaoii)　[akaii](https://github.com/Kruemblxzz)
+  
+   ask to be added
 </details>
+
 
 <img align="right" src="https://github.com/user-attachments/assets/9fd84aa6-757d-49a0-a264-eb1a46448aaf" width="400" alt="README image" />
