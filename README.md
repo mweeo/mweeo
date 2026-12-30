@@ -7,7 +7,7 @@
   [fyo ♡](https://github.com/Silly-Fyo)　[lio ♡](https://github.com/skincaves)　[papa remii](https://github.com/kingofalejandro)　[rui](https://github.com/rooielle)　[jaybie](https://github.com/JaysonCalix)
   
   [jaxiee ♡](https://github.com/lwkynotme)　[marshall](https://github.com/firepupp)
-  　[muffie](https://github.com/Knightb3rryyaoii)　[akaii](https://github.com/Kruemblxzz)
+  　[muffie](https://github.com/Knightb3rryyaoii)　[akaii](https://github.com/Kruemblxzz)　[solsies](https://github.com/solfies)
   
    ask to be added
 </details>
